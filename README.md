@@ -10,7 +10,6 @@ My background in media design gives me a strong understanding of visual communic
 
 I enjoy working on both frontend and backend development, building REST APIs, designing database structures and creating clean, maintainable code.
 
----
 
 ## 🚀 About Me
 
@@ -21,63 +20,38 @@ I enjoy working on both frontend and backend development, building REST APIs, de
 - 📱 Interested in responsive design and intuitive user interfaces
 - 🏡 Open to remote-first opportunities
 
----
 
 ## 🛠️ Tech Stack & Skills
 
 ### Frontend Development
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img src="https://skill-icons-v2.vercel.app/api/icons?i=html,css,sass,javascript,typescript,angular&theme=dark&perline=8" />
-    </td>
-    <td valign="middle">
-      REST API Integration
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://skill-icons-v2.vercel.app/api/icons?i=html,css,sass,javascript,typescript,angular&theme=dark&perline=8" align="middle" /> &nbsp; REST API Integration
+</p>
 
 ### Backend Development
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img src="https://skill-icons-v2.vercel.app/api/icons?i=python,django&theme=dark&perline=8" />
-    </td>
-    <td valign="middle">
-      REST API Development
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://skill-icons-v2.vercel.app/api/icons?i=python,django&theme=dark&perline=8" align="middle" /> &nbsp; REST API Development
+</p>
 
 ### Databases
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img src="https://skill-icons-v2.vercel.app/api/icons?i=postgresql,sqlite,supabase&theme=dark&perline=8" />
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://skill-icons-v2.vercel.app/api/icons?i=postgresql,sqlite,supabase&theme=dark&perline=8" />
+</p>
 
 ### Tools & Infrastructure
-<table>
-  <tr>
-    <td valign="middle">
-      <img src="https://skill-icons-v2.vercel.app/api/icons?i=git,github,docker,nodejs,vscode,postman,linux,nginx&theme=dark&perline=8" />
-    </td>
-  </tr>
-</table>
+
+<p>
+  <img src="https://skill-icons-v2.vercel.app/api/icons?i=git,github,docker,nodejs,vscode,postman,linux,nginx&theme=dark&perline=8" />
+</p>
 
 ## Design
-<table>
-  <tr>
-    <td valign="middle">
-      <img src="https://skill-icons-v2.vercel.app/api/icons?i=figma,photoshop,illustrator,indesign&theme=dark&perline=8" />
-    </td>
-  </tr>
-</table>
+
+<p>
+  <img src="https://skill-icons-v2.vercel.app/api/icons?i=figma,photoshop,illustrator,indesign&theme=dark&perline=8" />
+</p>
 
 
 
@@ -153,15 +127,15 @@ A task management application focused on organizing projects, tasks and workflow
 
 [View Project](https://github.com/MarcRiehl/join)
 
----
-
 ## 📈 My Contributions
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MarcRiehl&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcRiehl/MarcRiehl/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarcRiehl/MarcRiehl/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/MarcRiehl/MarcRiehl/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+  </picture>
 </p>
-
----
 
 ## 📫 Get in Touch
 
