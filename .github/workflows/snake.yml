@@ -6,7 +6,7 @@ on:
   workflow_dispatch: # manuell über den Actions-Tab startbar
   push:
     branches:
-      - master
+      - main
 
 jobs:
   generate:
