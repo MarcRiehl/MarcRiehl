@@ -53,27 +53,7 @@ I enjoy working on both frontend and backend development, building REST APIs, de
   <img src="https://skill-icons-v2.vercel.app/api/icons?i=figma,photoshop,illustrator,indesign&theme=dark&perline=8" />
 </p>
 
-
-
 ## 💻 Featured Projects
-
-### 🎬 Videoflix – Video Streaming Platform
-
-A video streaming application featuring user authentication and HLS-based video playback.
-
-**Key Features:**
-
-- User registration and authentication using JWT
-- Video processing and conversion
-- HLS streaming with different resolutions
-- REST API for video management
-- Docker-based development environment
-
-**Technologies:** Python · Django · Django REST Framework · Docker · PostgreSQL · HLS
-
-[View Project](https://github.com/MarcRiehl/Videoflix)
-
----
 
 ### 💼 Coderr – Offers & Orders API
 
@@ -89,7 +69,26 @@ A REST API for an offer and order management platform. The application provides 
 
 **Technologies:** Python · Django · Django REST Framework · SQLite · REST API
 
-[View Project](https://github.com/MarcRiehl/Coderr)
+- 💻 [GitHub Repository](https://github.com/MarcRiehl/Coderr)
+- 🌐 [Live Demo](https://coderr.marc-riehl.de/)
+
+---
+
+### 🎬 Videoflix – Video Streaming Platform
+
+A video streaming application featuring user authentication and HLS-based video playback.
+
+**Key Features:**
+
+- User registration and authentication using JWT
+- Video processing and conversion
+- HLS streaming with different resolutions
+- REST API for video management
+- Docker-based development environment
+
+**Technologies:** Python · Django · Django REST Framework · Docker · PostgreSQL · HLS
+
+💻 [GitHub Repository](https://github.com/MarcRiehl/Videoflix)
 
 ---
 
@@ -107,7 +106,7 @@ An application that generates interactive quizzes based on YouTube video URLs.
 
 **Technologies:** Python · Django · Django REST Framework · JWT · REST API
 
-[View Project](https://github.com/MarcRiehl/Quizly)
+💻 [GitHub Repository](https://github.com/MarcRiehl/Quizly)
 
 ---
 
@@ -125,7 +124,7 @@ A task management application focused on organizing projects, tasks and workflow
 
 **Technologies:** Angular · TypeScript · HTML · SCSS · Supabase
 
-[View Project](https://github.com/MarcRiehl/join)
+💻 [GitHub Repository](https://github.com/MarcRiehl/join)
 
 ## 📈 My Contributions
 
